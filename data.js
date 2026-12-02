@@ -237,6 +237,11 @@ const SERVERS = [
     repo:"hashicorp/terraform-mcp-server", url:"https://github.com/hashicorp/terraform-mcp-server",
     use:"Registry-aware IaC authoring — accurate provider/module docs while writing HCL.",
     env:[], inst:{t:"docker", v:"hashicorp/terraform-mcp-server"} },
+  { id:"sandscale", n:"Sandscale", cat:"cloud", tier:"freemium", badge:"official", tr:"http",
+    repo:null, url:"https://sandscale.dev",
+    use:"Gives each coding agent its own Firecracker microVM, with a network allowlist, Vault secrets and an audit log.",
+    env:[], inst:{t:"http", v:"https://mcp.sandscale.dev/mcp"},
+    sec:"Uses the signed-in Sandscale account and can start microVMs or read Vault secrets for that account." },
 
   // ---------- Search & Scraping ----------
   { id:"brave", n:"Brave Search", cat:"search", tier:"freemium", badge:"official", tr:"stdio",
