@@ -239,9 +239,9 @@ const SERVERS = [
     env:[], inst:{t:"docker", v:"hashicorp/terraform-mcp-server"} },
   { id:"sandscale", n:"Sandscale", cat:"cloud", tier:"freemium", badge:"official", tr:"http",
     repo:null, url:"https://sandscale.dev",
-    use:"Gives each coding agent its own Firecracker microVM, with a network allowlist, Vault secrets and an audit log.",
+    use:"Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.",
     env:[], inst:{t:"http", v:"https://mcp.sandscale.dev/mcp"},
-    sec:"Uses the signed-in Sandscale account and can start microVMs or read Vault secrets for that account." },
+    sec:"Uses the signed-in Sandscale account and can work with that developer's environments." },
 
   // ---------- Search & Scraping ----------
   { id:"brave", n:"Brave Search", cat:"search", tier:"freemium", badge:"official", tr:"stdio",
